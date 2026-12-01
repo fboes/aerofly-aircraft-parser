@@ -30,9 +30,8 @@ console.log(aircraftDataSets);
 
 ## Status
 
-[![GitHub Release](https://img.shields.io/github/v/release/fboes/aerofly-aircraft-parser)](https://github.com/fboes/aerofly-aircraft-parser/releases/latest)
 [![NPM Version](https://img.shields.io/npm/v/%40fboes%2Faerofly-aircraft-parser.svg)](https://www.npmjs.com/package/@fboes/aerofly-aircraft-parser)
-![GitHub Release Date](https://img.shields.io/github/release-date/fboes/aerofly-aircraft-parser)
+![NPM Last Update](https://img.shields.io/npm/last-update/%40fboes%2Faerofly-aircraft-parser)
 ![GitHub License](https://img.shields.io/github/license/fboes/aerofly-aircraft-parser)
 
 For a detailed history of changes, see [CHANGELOG.md](CHANGELOG.md).
