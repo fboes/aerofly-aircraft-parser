@@ -21,4 +21,3 @@ describe("getAeroflyAircraftFromDirectories", () => {
         console.log(aircraft, aircraft.liveries[0]);
     });
 });
-dist/index.test.js
