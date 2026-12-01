@@ -1,0 +1,37 @@
+<[file][][]
+    <[modelinformation][][]
+        <[stringt8c][ICAO][EXMB]>
+        <[string8][DisplayName][B]>
+        <[string8][DisplayNameFull][Example B]>
+        <[list_localized_text][Descriptions][]
+            <[localized_text][element][0]
+                <[string8u][Language][en]>
+                <[string8][Text][]>
+            >
+            <[localized_text][element][1]
+                <[string8u][Language][de]>
+                <[string8][Text][]>
+			>
+        >
+        <[float64][MaximumTakeoffMass][1300.0]>
+		<[float64][WingSpan]          [11.2]>
+        <[uint32] [Year]              [1962]>
+        <[uint32] [UnitsBuilt]        [1000]>
+        <[uint32] [EngineCount]       [1]>
+        <[float64][EnginePower]       [194000.0]>
+		<[float64][MaximumAirspeed]   [70.2]>
+		<[float64][MaximumSpeed]      [70.2]>
+		<[float64][MinimumAirspeed]   [21.5]>
+        <[float64][ApproachAirspeed]  [33.3]>
+        <[float64][CruiseAirspeed]    [55.6]>
+        <[float64][CruiseSpeed]       [61.5]>
+        <[float64][MaximumAltitude]   [4040.0]>
+        <[float64][CruiseAltitude]    [1826.0]>
+        <[float64][MaximumRange]      [670000.0]>
+		<[vector2_float64][FlapAirspeedRange]   [ 21.5 35.1 ]>
+		<[vector2_float64][NormalAirspeedRange] [ 21.5 43.2 ]>
+		<[vector2_float64][CautionAirspeedRange][ 43.2 61.5 ]>
+        <[string8][Tags][ airplane example ]>
+		<[string8][Pilot][]>
+    >
+>

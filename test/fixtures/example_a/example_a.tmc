@@ -1,0 +1,37 @@
+<[file][][]
+    <[modelinformation][][]
+        <[stringt8c][ICAO][EXMA]>
+        <[string8][DisplayName][A]>
+        <[string8][DisplayNameFull][Example A]>
+        <[list_localized_text][Descriptions][]
+            <[localized_text][element][0]
+                <[string8u][Language][en]>
+                <[string8][Text][]>
+            >
+            <[localized_text][element][1]
+                <[string8u][Language][de]>
+                <[string8][Text][]>
+			>
+        >
+        <[float64][MaximumTakeoffMass][1000.0]>
+		<[float64][WingSpan]          [10]>
+        <[uint32] [Year]              [2026]>
+        <[uint32] [UnitsBuilt]        [1]>
+        <[uint32] [EngineCount]       [1]>
+        <[float64][EnginePower]       [200.0]>
+		<[float64][MaximumAirspeed]   [100.0]>
+		<[float64][MaximumSpeed]      [105.0]>
+		<[float64][MinimumAirspeed]   [20.0]>
+        <[float64][ApproachAirspeed]  [30.0]>
+        <[float64][CruiseAirspeed]    [40.0]>
+        <[float64][CruiseSpeed]       [45.0]>
+        <[float64][MaximumAltitude]   [2000.0]>
+        <[float64][CruiseAltitude]    [1000.0]>
+        <[float64][MaximumRange]      [10000.0]>
+		<[vector2_float64][FlapAirspeedRange]   [ 10 20 ]>
+		<[vector2_float64][NormalAirspeedRange] [ 20 30 ]>
+		<[vector2_float64][CautionAirspeedRange][ 30 40 ]>
+        <[string8][Tags][ airplane example ]>
+		<[string8][Pilot][]>
+    >
+>
