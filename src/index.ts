@@ -120,7 +120,7 @@ function parseLiveries(tmcPath: string): AeroflyAircraftLivery[] {
         ...fs
             .globSync(path.join(path.dirname(tmcPath), "*", "preview.ttx"))
             .map((liveryPreviewPath): AeroflyAircraftLivery => parseLivery(liveryPreviewPath))
-            .sort((a, b) => (a.name > b.name ? 1 : -1)),
+            .sort((a, b) => (a.name.toLowerCase() > b.name.toLowerCase() ? 1 : -1)),
     ];
 }
 
